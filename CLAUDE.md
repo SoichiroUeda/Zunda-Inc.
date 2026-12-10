@@ -21,7 +21,7 @@ No file in this repository is ever deleted, and no old version is ever lost. Thi
 
 ## Rule 2: Confidentiality
 
-`owner_notes.md`, `dev_survey_results.md`, and `handoff.md` are for ぷらぐら only (`dev_survey_results.md` holds members' individual answers; `handoff.md` summarizes the current state, including confidential items).
+`owner_notes.md`, `dev_survey_results.md`, `handoff.md`, and `payments.md` are for ぷらぐら only (`payments.md` is the reward ledger; never write payment destinations such as PayPay IDs, phone numbers, or bank accounts in it; `dev_survey_results.md` holds members' individual answers; `handoff.md` summarizes the current state, including confidential items).
 
 Refer to members by initials (e.g. KY, IH, FT, IT) in this repository, not by full names.
 
@@ -36,7 +36,7 @@ Refer to members by initials (e.g. KY, IH, FT, IT) in this repository, not by fu
 - The owner may lend MacBooks for development
 - The project aims to release the app to the general public eventually (announced to the member group LINE on 2026-12-10). The timing, pricing, and any company plans stay owner-only
 
-Member-facing material: `project.md`, `dev_survey.md`, `kickoff.md`, `feature_discussion.md`, `alpha_spec.md`, `marketing_alpha.md`, `beta_invite.md`, `beta_agreement.md`, `beta_spec.md`, `beta_consent_draft.md`, `beta_recruit_draft.md`, `app_repo_drafts/`, `recruit*`, and anything written for project members or for the app's codebase. If unsure whether something is member-facing, ask.
+Member-facing material: `project.md`, `dev_survey.md`, `kickoff.md`, `feature_discussion.md`, `alpha_spec.md`, `marketing_alpha.md`, `beta_invite.md`, `beta_agreement.md`, `beta_spec.md`, `beta2_agreement.md`, `beta_consent_draft.md`, `beta_recruit_draft.md`, `app_repo_drafts/`, `recruit*`, and anything written for project members or for the app's codebase. If unsure whether something is member-facing, ask.
 
 ## Rule 3: Source priority
 
@@ -55,10 +55,12 @@ Member-facing material: `project.md`, `dev_survey.md`, `kickoff.md`, `feature_di
 | `marketing_alpha.md` | Alpha-week work plan for marketing members (member-facing) |
 | `beta_invite.md` | Beta invitation: goals, schedule, roles, reward conditions, what to reply. Given to members when asking whether they continue (member-facing) |
 | `beta_agreement.md` | One-page agreement for members who continue into the beta: reward, rights to deliverables, confidentiality, leaving (member-facing) |
+| `beta2_agreement.md` | Agreement for members who join the development from 2026-12-14 to 2027-01-24 ("beta2"; checkpoint on 12-27): work via Issues, owner owns all files, 24-hour first reply, 4,000 yen per qualifying week, rights, confidentiality, leaving (member-facing). Do not write what beta2 is for (e.g. a public beta) in member-facing material |
 | `beta_spec.md` | Beta development spec for developers: what to build, owners, schedule, data, rules (member-facing; copy to the app repo to share). **v12–v17 were edited only in the app repo (v17 is copied to `trash/2026-12-10_beta_spec_v17.md`; v12–v16 are not in this repo). From v18 (2026-12-10) the master copy is here again: edit it here, then the owner downloads it and has the app repo's Claude replace `docs/beta_spec.md` without changing a character. Before editing, ask the owner whether the app repo's version line still matches this copy's** |
 | `beta_consent_draft.md` | Draft of the beta consent text (S0 screen), consent form, and privacy policy for testers (member-facing; IH checks the technical parts, then it goes to the app repo's `hosting/public/privacy.html`) |
 | `beta_recruit_draft.md` | Draft of the beta tester recruitment: group LINE message for the club, application form items, individual follow-up with the tester number (member-facing; MH revises it; the group message goes to the 71-person club LINE, so nothing owner-only) |
 | `app_repo_drafts/` | Drafts of files for the app repo (`app_CLAUDE.md` → `CLAUDE.md`, `app_AGENTS.md` → `AGENTS.md`, `app_README.md` → `README.md`). Member-facing. Prefixed with `app_` so they are not loaded as this repo's instructions. Keep `app_CLAUDE.md` and `app_AGENTS.md` identical except the title line |
+| `payments.md` | Reward ledger: who, which weeks, amount, method, paid date (owner-only; no payment destinations) |
 | `handoff.md` | Current-state summary for starting a new chat (owner-only). Read it right after this file. Update it when the state changes significantly |
 | `owner_notes.md` | Owner-only notes (confidential) |
 | `dev_survey_results.md` | Developer survey answers and analysis (owner-only) |
