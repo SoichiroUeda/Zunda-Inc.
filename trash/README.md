@@ -134,3 +134,5 @@
 | 2026-12-10 | `2026-12-10_handoff_v37.md` | `handoff.md` | v38 作成のため（beta2 の名前と取り決め、FT の返事、謝礼の台帳、パブリックβのテストの時期の案 A） | `handoff.md`（v38） |
 | 2026-12-11 | `2026-12-11_CLAUDE.md` | `CLAUDE.md` | `beta2_invite.md`（メンバー向け）を足すため | `CLAUDE.md` |
 | 2026-12-11 | `2026-12-11_handoff_v38.md` | `handoff.md` | v39 作成のため（beta2 の目標、1 月に新しくテスターを募集すること、そのためのオーナーの作業） | `handoff.md`（v39） |
+| 2026-12-11 | `2026-12-11_CLAUDE_2.md` | `CLAUDE.md` | `beta2_features.md`（メンバー向け）を足すため | `CLAUDE.md` |
+| 2026-12-11 | `2026-12-11_handoff_v39.md` | `handoff.md` | v40 作成のため（beta2 で拡充する機能の一覧の案、ぷらぐらの気づき） | `handoff.md`（v40） |
