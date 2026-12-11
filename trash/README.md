@@ -132,3 +132,5 @@
 | 2026-12-10 | `2026-12-10_handoff_v36.md` | `handoff.md` | v37 作成のため（続きの連絡の期限は 12/14、確定は 12/13 まで、仕様書の正をこちらに戻した） | `handoff.md`（v37） |
 | 2026-12-10 | `2026-12-10_CLAUDE_3.md` | `CLAUDE.md` | `payments.md`（オーナーだけ）と `beta2_agreement.md`（メンバー向け）を足すため | `CLAUDE.md` |
 | 2026-12-10 | `2026-12-10_handoff_v37.md` | `handoff.md` | v38 作成のため（beta2 の名前と取り決め、FT の返事、謝礼の台帳、パブリックβのテストの時期の案 A） | `handoff.md`（v38） |
+| 2026-12-11 | `2026-12-11_CLAUDE.md` | `CLAUDE.md` | `beta2_invite.md`（メンバー向け）を足すため | `CLAUDE.md` |
+| 2026-12-11 | `2026-12-11_handoff_v38.md` | `handoff.md` | v39 作成のため（beta2 の目標、1 月に新しくテスターを募集すること、そのためのオーナーの作業） | `handoff.md`（v39） |
