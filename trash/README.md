@@ -144,3 +144,7 @@
 | 2026-12-12 | `2026-12-12_beta2_features_v2.md` | `beta2_features.md` | v3 作成のため（F2 は始めた時刻に固定、F15 で 24 時間を切ったら「今日必ずやる」、F15 の提案は丸ごと、を決定に） | `beta2_features.md`（v3） |
 | 2026-12-12 | `2026-12-12_CLAUDE_2.md` | `CLAUDE.md` | `beta2_recruit.md`（広い範囲向けの募集）を足し、`beta2_invite.md` の対象を直すため | `CLAUDE.md` |
 | 2026-12-12 | `2026-12-12_handoff_v41.md` | `handoff.md` | v42 作成のため（F2・F15 の決定、案内と募集の分け方、beta2 を始めるまでの流れ） | `handoff.md`（v42） |
+| 2026-12-12 | `2026-12-12_beta_spec_v18.md` | `beta_spec.md` | Rism 側で v19（12/10。3.19〜3.21、12/14 の更新の中身）になったので、その版をここに写す | `beta_spec.md`（v19 の写し） |
+| 2026-12-12 | `2026-12-12_beta2_features_v3.md` | `beta2_features.md` | v4 作成のため（仕様書 v19 の 12/14 の更新に合わせて F1・F6・F8・F9 を直す） | `beta2_features.md`（v4） |
+| 2026-12-12 | `2026-12-12_CLAUDE_3.md` | `CLAUDE.md` | `beta2_spec.md` を足し、仕様書 v19 を写したことを書くため | `CLAUDE.md` |
+| 2026-12-12 | `2026-12-12_handoff_v42.md` | `handoff.md` | v43 作成のため（仕様書 v19 を写した、`beta2_spec.md` v1） | `handoff.md`（v43） |
