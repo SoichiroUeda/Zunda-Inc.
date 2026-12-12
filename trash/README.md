@@ -136,3 +136,7 @@
 | 2026-12-11 | `2026-12-11_handoff_v38.md` | `handoff.md` | v39 作成のため（beta2 の目標、1 月に新しくテスターを募集すること、そのためのオーナーの作業） | `handoff.md`（v39） |
 | 2026-12-11 | `2026-12-11_CLAUDE_2.md` | `CLAUDE.md` | `beta2_features.md`（メンバー向け）を足すため | `CLAUDE.md` |
 | 2026-12-11 | `2026-12-11_handoff_v39.md` | `handoff.md` | v40 作成のため（beta2 で拡充する機能の一覧の案、ぷらぐらの気づき） | `handoff.md`（v40） |
+| 2026-12-12 | `2026-12-12_beta2_features_v1.md` | `beta2_features.md` | v2 作成のため（1/4 に配り 1/11・1/18 に更新、F1 はできている見込み、F2 の画面、F4 の範囲と戻し方、F15 段階 1 の決め事） | `beta2_features.md`（v2） |
+| 2026-12-12 | `2026-12-12_beta2_invite_v1.md` | `beta2_invite.md` | v2 作成のため（新しいテスターに配るのを 1/4 にし、1/11・1/18 に更新、募集を 12 月下旬に） | `beta2_invite.md`（v2） |
+| 2026-12-12 | `2026-12-12_CLAUDE.md` | `CLAUDE.md` | beta2 の日程（1/4 配布、機能の締め切り 12/29）に合わせるため | `CLAUDE.md` |
+| 2026-12-12 | `2026-12-12_handoff_v40.md` | `handoff.md` | v41 作成のため（1/4 の配布、12/12 の機能の決定） | `handoff.md`（v41） |
