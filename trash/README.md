@@ -152,3 +152,5 @@
 | 2026-12-12 | `2026-12-12_beta2_features_v4.md` | `beta2_features.md` | v5 作成のため（F5 の 6 限・土曜、F8、記録の取り出し、2 日前の通知の時刻、1/11・1/18 の締め切り） | `beta2_features.md`（v5） |
 | 2026-12-12 | `2026-12-12_handoff_v43.md` | `handoff.md` | v44 作成のため（`beta2_spec.md` v2、12/12 の決定、3.21 が入った） | `handoff.md`（v44） |
 | 2026-12-12 | `2026-12-12_CLAUDE_4.md` | `CLAUDE.md` | `beta2_spec.md` の行を v2 に合わせるため | `CLAUDE.md` |
+| 2026-12-12 | `2026-12-12_beta2_spec_v2.md` | `beta2_spec.md` | v3 作成のため（6 限の時刻を決定、F17 のメールアドレスは同意書に書く形に決定） | `beta2_spec.md`（v3） |
+| 2026-12-12 | `2026-12-12_handoff_v44.md` | `handoff.md` | v45 作成のため（`beta2_spec.md` v3 の決定） | `handoff.md`（v45） |
