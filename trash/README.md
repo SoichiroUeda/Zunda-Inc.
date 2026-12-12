@@ -140,3 +140,7 @@
 | 2026-12-12 | `2026-12-12_beta2_invite_v1.md` | `beta2_invite.md` | v2 作成のため（新しいテスターに配るのを 1/4 にし、1/11・1/18 に更新、募集を 12 月下旬に） | `beta2_invite.md`（v2） |
 | 2026-12-12 | `2026-12-12_CLAUDE.md` | `CLAUDE.md` | beta2 の日程（1/4 配布、機能の締め切り 12/29）に合わせるため | `CLAUDE.md` |
 | 2026-12-12 | `2026-12-12_handoff_v40.md` | `handoff.md` | v41 作成のため（1/4 の配布、12/12 の機能の決定） | `handoff.md`（v41） |
+| 2026-12-12 | `2026-12-12_beta2_invite_v2.md` | `beta2_invite.md` | v3 作成のため（対象を「12/10 のお知らせのあと、12 月以降の Rism に興味を持ってくれた人」にした） | `beta2_invite.md`（v3） |
+| 2026-12-12 | `2026-12-12_beta2_features_v2.md` | `beta2_features.md` | v3 作成のため（F2 は始めた時刻に固定、F15 で 24 時間を切ったら「今日必ずやる」、F15 の提案は丸ごと、を決定に） | `beta2_features.md`（v3） |
+| 2026-12-12 | `2026-12-12_CLAUDE_2.md` | `CLAUDE.md` | `beta2_recruit.md`（広い範囲向けの募集）を足し、`beta2_invite.md` の対象を直すため | `CLAUDE.md` |
+| 2026-12-12 | `2026-12-12_handoff_v41.md` | `handoff.md` | v42 作成のため（F2・F15 の決定、案内と募集の分け方、beta2 を始めるまでの流れ） | `handoff.md`（v42） |
