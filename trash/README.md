@@ -148,3 +148,7 @@
 | 2026-12-12 | `2026-12-12_beta2_features_v3.md` | `beta2_features.md` | v4 作成のため（仕様書 v19 の 12/14 の更新に合わせて F1・F6・F8・F9 を直す） | `beta2_features.md`（v4） |
 | 2026-12-12 | `2026-12-12_CLAUDE_3.md` | `CLAUDE.md` | `beta2_spec.md` を足し、仕様書 v19 を写したことを書くため | `CLAUDE.md` |
 | 2026-12-12 | `2026-12-12_handoff_v42.md` | `handoff.md` | v43 作成のため（仕様書 v19 を写した、`beta2_spec.md` v1） | `handoff.md`（v43） |
+| 2026-12-12 | `2026-12-12_beta2_spec_v1.md` | `beta2_spec.md` | v2 作成のため（1/11・1/18 の更新と後半の機能を書き、12/12 の決定〔6 限・土曜、タスクの記録、同意の取り直し、3.21 が入った、朝の通知の時刻〕を入れる） | `beta2_spec.md`（v2） |
+| 2026-12-12 | `2026-12-12_beta2_features_v4.md` | `beta2_features.md` | v5 作成のため（F5 の 6 限・土曜、F8、記録の取り出し、2 日前の通知の時刻、1/11・1/18 の締め切り） | `beta2_features.md`（v5） |
+| 2026-12-12 | `2026-12-12_handoff_v43.md` | `handoff.md` | v44 作成のため（`beta2_spec.md` v2、12/12 の決定、3.21 が入った） | `handoff.md`（v44） |
+| 2026-12-12 | `2026-12-12_CLAUDE_4.md` | `CLAUDE.md` | `beta2_spec.md` の行を v2 に合わせるため | `CLAUDE.md` |
