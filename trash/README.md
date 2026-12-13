@@ -169,3 +169,6 @@
 | 2026-12-13 | `2026-12-13_beta2_spec_v3.md` | `beta2_spec.md` | v4 作成のため（日程の表から「beta2 の区切り」を消した） | `beta2_spec.md`（v4） |
 | 2026-12-13 | `2026-12-13_handoff_v47.md` | `handoff.md` | v48 作成のため（12/27 の区切りをなくした） | `handoff.md`（v48） |
 | 2026-12-13 | `2026-12-13_CLAUDE.md` | `CLAUDE.md` | `beta2_agreement.md` の行から 12-27 の区切りを消した | `CLAUDE.md` |
+| 2026-12-13 | `2026-12-13_beta2_invite_v6.md` | `beta2_invite.md` | v7 作成のため（2.2 の紹介動画を Discord の運用に替えた） | `beta2_invite.md`（v7） |
+| 2026-12-13 | `2026-12-13_beta2_recruit_v4.md` | `beta2_recruit.md` | v5 作成のため（案内 v7 に合わせて紹介動画を Discord の運用に替えた） | `beta2_recruit.md`（v5） |
+| 2026-12-13 | `2026-12-13_handoff_v48.md` | `handoff.md` | v49 作成のため（紹介動画をやめて Discord の運用） | `handoff.md`（v49） |
