@@ -154,3 +154,7 @@
 | 2026-12-12 | `2026-12-12_CLAUDE_4.md` | `CLAUDE.md` | `beta2_spec.md` の行を v2 に合わせるため | `CLAUDE.md` |
 | 2026-12-12 | `2026-12-12_beta2_spec_v2.md` | `beta2_spec.md` | v3 作成のため（6 限の時刻を決定、F17 のメールアドレスは同意書に書く形に決定） | `beta2_spec.md`（v3） |
 | 2026-12-12 | `2026-12-12_handoff_v44.md` | `handoff.md` | v45 作成のため（`beta2_spec.md` v3 の決定） | `handoff.md`（v45） |
+| 2026-12-13 | `2026-12-13_beta2_agreement_v1.md` | `beta2_agreement.md` | v2 作成のため（どの週で終えてもよい、作業を始める前の連絡、自分で伝えた期限を守れなかった週は謝礼なし） | `beta2_agreement.md`（v2） |
+| 2026-12-13 | `2026-12-13_beta2_invite_v3.md` | `beta2_invite.md` | v4 作成のため（取り決め v2 に合わせて謝礼の条件・活動量・始める前の連絡） | `beta2_invite.md`（v4） |
+| 2026-12-13 | `2026-12-13_beta2_recruit_v1.md` | `beta2_recruit.md` | v2 作成のため（取り決め v2 に合わせて謝礼の条件・活動量・途中で終えてよい） | `beta2_recruit.md`（v2） |
+| 2026-12-13 | `2026-12-13_handoff_v45.md` | `handoff.md` | v46 作成のため（`beta2_agreement.md` v2） | `handoff.md`（v46） |
