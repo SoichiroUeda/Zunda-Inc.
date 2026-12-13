@@ -162,3 +162,10 @@
 | 2026-12-13 | `2026-12-13_beta2_invite_v4.md` | `beta2_invite.md` | v5 作成のため（取り決め v3 に合わせた） | `beta2_invite.md`（v5） |
 | 2026-12-13 | `2026-12-13_beta2_recruit_v2.md` | `beta2_recruit.md` | v3 作成のため（取り決め v3 に合わせた） | `beta2_recruit.md`（v3） |
 | 2026-12-13 | `2026-12-13_handoff_v46.md` | `handoff.md` | v47 作成のため（`beta2_agreement.md` v3） | `handoff.md`（v47） |
+| 2026-12-13 | `2026-12-13_beta2_agreement_v3.md` | `beta2_agreement.md` | v4 作成のため（12/27 の区切りをなくし、7 を「いつでも抜けられます」に） | `beta2_agreement.md`（v4） |
+| 2026-12-13 | `2026-12-13_beta2_invite_v5.md` | `beta2_invite.md` | v6 作成のため（日程の表から 12/27 の区切りを消した） | `beta2_invite.md`（v6） |
+| 2026-12-13 | `2026-12-13_beta2_recruit_v3.md` | `beta2_recruit.md` | v4 作成のため（日程の表から 12/27 の区切りを消した） | `beta2_recruit.md`（v4） |
+| 2026-12-13 | `2026-12-13_beta2_features_v5.md` | `beta2_features.md` | v6 作成のため（日程の表から 12/27 の区切りを消した） | `beta2_features.md`（v6） |
+| 2026-12-13 | `2026-12-13_beta2_spec_v3.md` | `beta2_spec.md` | v4 作成のため（日程の表から「beta2 の区切り」を消した） | `beta2_spec.md`（v4） |
+| 2026-12-13 | `2026-12-13_handoff_v47.md` | `handoff.md` | v48 作成のため（12/27 の区切りをなくした） | `handoff.md`（v48） |
+| 2026-12-13 | `2026-12-13_CLAUDE.md` | `CLAUDE.md` | `beta2_agreement.md` の行から 12-27 の区切りを消した | `CLAUDE.md` |
