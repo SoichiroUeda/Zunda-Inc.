@@ -158,3 +158,7 @@
 | 2026-12-13 | `2026-12-13_beta2_invite_v3.md` | `beta2_invite.md` | v4 作成のため（取り決め v2 に合わせて謝礼の条件・活動量・始める前の連絡） | `beta2_invite.md`（v4） |
 | 2026-12-13 | `2026-12-13_beta2_recruit_v1.md` | `beta2_recruit.md` | v2 作成のため（取り決め v2 に合わせて謝礼の条件・活動量・途中で終えてよい） | `beta2_recruit.md`（v2） |
 | 2026-12-13 | `2026-12-13_handoff_v45.md` | `handoff.md` | v46 作成のため（`beta2_agreement.md` v2） | `handoff.md`（v46） |
+| 2026-12-13 | `2026-12-13_beta2_agreement_v2.md` | `beta2_agreement.md` | v3 作成のため（24 時間以内に対応を終えたら一次返信は不要、始める前の連絡をやめた） | `beta2_agreement.md`（v3） |
+| 2026-12-13 | `2026-12-13_beta2_invite_v4.md` | `beta2_invite.md` | v5 作成のため（取り決め v3 に合わせた） | `beta2_invite.md`（v5） |
+| 2026-12-13 | `2026-12-13_beta2_recruit_v2.md` | `beta2_recruit.md` | v3 作成のため（取り決め v3 に合わせた） | `beta2_recruit.md`（v3） |
+| 2026-12-13 | `2026-12-13_handoff_v46.md` | `handoff.md` | v47 作成のため（`beta2_agreement.md` v3） | `handoff.md`（v47） |
