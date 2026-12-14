@@ -172,3 +172,5 @@
 | 2026-12-13 | `2026-12-13_beta2_invite_v6.md` | `beta2_invite.md` | v7 作成のため（2.2 の紹介動画を Discord の運用に替えた） | `beta2_invite.md`（v7） |
 | 2026-12-13 | `2026-12-13_beta2_recruit_v4.md` | `beta2_recruit.md` | v5 作成のため（案内 v7 に合わせて紹介動画を Discord の運用に替えた） | `beta2_recruit.md`（v5） |
 | 2026-12-13 | `2026-12-13_handoff_v48.md` | `handoff.md` | v49 作成のため（紹介動画をやめて Discord の運用） | `handoff.md`（v49） |
+| 2026-12-14 | `2026-12-14_beta2_spec_v4.md` | `beta2_spec.md` | v5 作成のため（AI の比較テスト〔3.7〕、Claude に替える場合の作り、同意書の AI の会社） | `beta2_spec.md`（v5） |
+| 2026-12-14 | `2026-12-14_handoff_v49.md` | `handoff.md` | v50 作成のため（AI のモデルの比較、`beta2_spec.md` v5） | `handoff.md`（v50） |
