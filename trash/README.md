@@ -174,3 +174,8 @@
 | 2026-12-13 | `2026-12-13_handoff_v48.md` | `handoff.md` | v49 作成のため（紹介動画をやめて Discord の運用） | `handoff.md`（v49） |
 | 2026-12-14 | `2026-12-14_beta2_spec_v4.md` | `beta2_spec.md` | v5 作成のため（AI の比較テスト〔3.7〕、Claude に替える場合の作り、同意書の AI の会社） | `beta2_spec.md`（v5） |
 | 2026-12-14 | `2026-12-14_handoff_v49.md` | `handoff.md` | v50 作成のため（AI のモデルの比較、`beta2_spec.md` v5） | `handoff.md`（v50） |
+| 2026-12-14 | `2026-12-14_beta_spec_v19.md` | `beta_spec.md` | リポジトリで v20〜v22 が書かれていたため、v22 の写しに置き換え | `beta_spec.md`（v22 → v23） |
+| 2026-12-14 | `2026-12-14_beta_spec_v22.md` | `beta_spec.md` | Rism の `docs/beta_spec.md` v22 の写し（オーナーが添付。1 文字も変えていない）。v23 作成のため（3.6 のアプリ側を PR 186 のあとの形に） | `beta_spec.md`（v23） |
+| 2026-12-14 | `2026-12-14_beta2_spec_v5.md` | `beta2_spec.md` | v6 作成のため（元にする仕様書を v23 に、3.7 のアプリ側の書き方、古い「v3 以降」） | `beta2_spec.md`（v6） |
+| 2026-12-14 | `2026-12-14_CLAUDE.md` | `CLAUDE.md` | `beta_spec.md`・`beta2_spec.md` の行を v23・v5 以降に合わせた | `CLAUDE.md` |
+| 2026-12-14 | `2026-12-14_handoff_v50.md` | `handoff.md` | v51 作成のため（仕様書の写し v22・v23、beta2_spec v6） | `handoff.md`（v51） |
