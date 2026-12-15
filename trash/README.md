@@ -182,3 +182,6 @@
 | 2026-12-15 | `2026-12-15_handoff_v51.md` | `handoff.md` | v52 作成のため（FT が beta2 に参加） | `handoff.md`（v52） |
 | 2026-12-15 | `2026-12-15_beta2_spec_v6.md` | `beta2_spec.md` | v7 作成のため（FT が参加、3.7 の道具を FT に、2 章の「開発（オーナー）」を「開発」に） | `beta2_spec.md`（v7） |
 | 2026-12-15 | `2026-12-15_handoff_v52.md` | `handoff.md` | v53 作成のため（FT が v4 に同意、最初の作業は 3.7） | `handoff.md`（v53） |
+| 2026-12-15 | `2026-12-15_beta2_spec_v7.md` | `beta2_spec.md` | リポジトリ側の v7（12/14 の決定）と合わせた v8 の写しに置き換え（ぷらぐらが添付） | `beta2_spec.md`（v8） |
+| 2026-12-15 | `2026-12-15_payments_v1.md` | `payments.md` | v2 作成のため（beta2 の条件を取り決め v4 に、FT を 12/14 の週から） | `payments.md`（v2） |
+| 2026-12-15 | `2026-12-15_handoff_v53.md` | `handoff.md` | v54 作成のため（beta2_spec v8、FT の謝礼は 12/14 の週から） | `handoff.md`（v54） |
