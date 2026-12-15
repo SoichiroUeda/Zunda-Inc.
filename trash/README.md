@@ -180,3 +180,5 @@
 | 2026-12-14 | `2026-12-14_CLAUDE.md` | `CLAUDE.md` | `beta_spec.md`・`beta2_spec.md` の行を v23・v5 以降に合わせた | `CLAUDE.md` |
 | 2026-12-14 | `2026-12-14_handoff_v50.md` | `handoff.md` | v51 作成のため（仕様書の写し v22・v23、beta2_spec v6） | `handoff.md`（v51） |
 | 2026-12-15 | `2026-12-15_handoff_v51.md` | `handoff.md` | v52 作成のため（FT が beta2 に参加） | `handoff.md`（v52） |
+| 2026-12-15 | `2026-12-15_beta2_spec_v6.md` | `beta2_spec.md` | v7 作成のため（FT が参加、3.7 の道具を FT に、2 章の「開発（オーナー）」を「開発」に） | `beta2_spec.md`（v7） |
+| 2026-12-15 | `2026-12-15_handoff_v52.md` | `handoff.md` | v53 作成のため（FT が v4 に同意、最初の作業は 3.7） | `handoff.md`（v53） |
