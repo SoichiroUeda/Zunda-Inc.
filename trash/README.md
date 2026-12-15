@@ -179,3 +179,4 @@
 | 2026-12-14 | `2026-12-14_beta2_spec_v5.md` | `beta2_spec.md` | v6 作成のため（元にする仕様書を v23 に、3.7 のアプリ側の書き方、古い「v3 以降」） | `beta2_spec.md`（v6） |
 | 2026-12-14 | `2026-12-14_CLAUDE.md` | `CLAUDE.md` | `beta_spec.md`・`beta2_spec.md` の行を v23・v5 以降に合わせた | `CLAUDE.md` |
 | 2026-12-14 | `2026-12-14_handoff_v50.md` | `handoff.md` | v51 作成のため（仕様書の写し v22・v23、beta2_spec v6） | `handoff.md`（v51） |
+| 2026-12-15 | `2026-12-15_handoff_v51.md` | `handoff.md` | v52 作成のため（FT が beta2 に参加） | `handoff.md`（v52） |
