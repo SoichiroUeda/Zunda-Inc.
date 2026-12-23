@@ -185,3 +185,4 @@
 | 2026-12-15 | `2026-12-15_beta2_spec_v7.md` | `beta2_spec.md` | リポジトリ側の v7（12/14 の決定）と合わせた v8 の写しに置き換え（ぷらぐらが添付） | `beta2_spec.md`（v8） |
 | 2026-12-15 | `2026-12-15_payments_v1.md` | `payments.md` | v2 作成のため（beta2 の条件を取り決め v4 に、FT を 12/14 の週から） | `payments.md`（v2） |
 | 2026-12-15 | `2026-12-15_handoff_v53.md` | `handoff.md` | v54 作成のため（beta2_spec v8、FT の謝礼は 12/14 の週から） | `handoff.md`（v54） |
+| 2026-12-23 | `2026-12-23_beta2_spec_v8.md` | `beta2_spec.md` | アプリのリポジトリの v10（12/21：交渉の AI を 1/4 の版から Claude Haiku 5.5 に、保険のビルドを足した日程、同意書 v10）の写しに置き換え（ぷらぐらが添付。v9 はこのリポジトリにない） | `beta2_spec.md`（v10） |
