@@ -36,7 +36,7 @@ Refer to members by initials (e.g. KY, IH, FT, IT) in this repository, not by fu
 - The owner may lend MacBooks for development
 - The project aims to release the app to the general public eventually (announced to the member group LINE on 2026-12-10). The timing, pricing, and any company plans stay owner-only
 
-Member-facing material: `project.md`, `dev_survey.md`, `kickoff.md`, `feature_discussion.md`, `alpha_spec.md`, `marketing_alpha.md`, `beta_invite.md`, `beta_agreement.md`, `beta_spec.md`, `beta2_invite.md`, `beta2_recruit.md`, `beta2_agreement.md`, `beta2_features.md`, `beta2_spec.md`, `beta_consent_draft.md`, `beta_recruit_draft.md`, `beta_end_survey.md`, `app_repo_drafts/`, `recruit*`, and anything written for project members or for the app's codebase. If unsure whether something is member-facing, ask.
+Member-facing material: `project.md`, `dev_survey.md`, `kickoff.md`, `feature_discussion.md`, `alpha_spec.md`, `marketing_alpha.md`, `beta_invite.md`, `beta_agreement.md`, `beta_spec.md`, `beta2_invite.md`, `beta2_recruit.md`, `beta2_agreement.md`, `beta2_features.md`, `beta2_spec.md`, `beta_consent_draft.md`, `beta_recruit_draft.md`, `beta_end_survey.md`, `beta2_tester_recruit.md`, `app_repo_drafts/`, `recruit*`, and anything written for project members or for the app's codebase. If unsure whether something is member-facing, ask.
 
 ## Rule 3: Source priority
 
@@ -71,7 +71,9 @@ Member-facing material: `project.md`, `dev_survey.md`, `kickoff.md`, `feature_di
 | `dev_survey_results.md` | Developer survey answers and analysis (owner-only) |
 | `recruit.md`, `recruitdocument.pdf`, `recruitslide.pdf` | Recruiting materials |
 | `share/` | PDFs for members, generated from `project.md` and `kickoff.md` (kickoff's owner checklist is left out) |
+| `beta2_tester_recruit.md` | Recruitment of testers for the January test (01-04 to 01-24): the group LINE post (12-24), the new application form (deadline 12-29; asks for the December tester number to keep it), the tester-number email, what the 01-04 email holds, how to send (tester-facing; the post goes to the 71-person club LINE, so nothing owner-only; no names of 01-11/01-18 features) |
 | `scripts/beta_tester_mail.gs` | Google Apps Script the owner pastes into the beta application form's response sheet: assigns 3-digit tester numbers and emails each applicant from the project Gmail (steps in `beta_recruit_draft.md` 5). No tester data in the repo |
+| `scripts/beta2_tester_mail.gs` | The January version of the script above, for the new application form: numbers from 201, reuses a December number (101 to 199) if the applicant gives one, no "before" form (steps in `beta2_tester_recruit.md` 5). No tester data in the repo |
 | `scripts/build_share_pdfs.mjs` | Builds `share/`. Run: `NODE_PATH=/opt/node-tools/node_modules node scripts/build_share_pdfs.mjs` |
 | `trash/` | Old versions and retired files. See `trash/README.md` |
 

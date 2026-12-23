@@ -193,3 +193,6 @@
 | 2026-12-23 | `2026-12-23_beta_end_survey_v2.md` | `beta_end_survey.md` | v3 作成のため（「いくらなら払うか」〔D4〕を入れない。ぷらぐら決定） | `beta_end_survey.md`（v3） |
 | 2026-12-23 | `2026-12-23_handoff_v55.md` | `handoff.md` | v56 作成のため（アンケートに D4 を入れないこと） | `handoff.md`（v56） |
 | 2026-12-23 | `2026-12-23_CLAUDE_2.md` | `CLAUDE.md` | アンケートの説明から、払う額の質問を外すため | `CLAUDE.md` |
+| 2026-12-23 | `2026-12-23_beta2_tester_mail.gs` | `scripts/beta2_tester_mail.gs` | 同じ日に作った最初の版。メールの文の日付の前後の空白を直すため | `scripts/beta2_tester_mail.gs` |
+| 2026-12-23 | `2026-12-23_CLAUDE_3.md` | `CLAUDE.md` | `beta2_tester_recruit.md` と `scripts/beta2_tester_mail.gs` を足すため | `CLAUDE.md` |
+| 2026-12-23 | `2026-12-23_handoff_v56.md` | `handoff.md` | v57 作成のため（1 月のテスターの募集の下書き） | `handoff.md`（v57） |
