@@ -190,3 +190,6 @@
 | 2026-12-23 | `2026-12-23_CLAUDE.md` | `CLAUDE.md` | `beta_end_survey.md` を足し、`beta2_spec.md` v10 のことを書くため | `CLAUDE.md` |
 | 2026-12-23 | `2026-12-15_handoff_v54.md` | `handoff.md` | v55 作成のため（12/23 の今：beta2_spec v10、Rism の状態、謝礼を払った、終わりのアンケートの下書き）。**移した日は 12/23。名前の日付を誤って 12-15 にした（trash の名前は変えない決まりのため、このまま）** | `handoff.md`（v55） |
 | 2026-12-23 | `2026-12-23_beta_end_survey_v1.md` | `beta_end_survey.md` | v2 作成のため（共有範囲の行に、テスター向けの資料に書かない言葉が入っていた） | `beta_end_survey.md`（v2） |
+| 2026-12-23 | `2026-12-23_beta_end_survey_v2.md` | `beta_end_survey.md` | v3 作成のため（「いくらなら払うか」〔D4〕を入れない。ぷらぐら決定） | `beta_end_survey.md`（v3） |
+| 2026-12-23 | `2026-12-23_handoff_v55.md` | `handoff.md` | v56 作成のため（アンケートに D4 を入れないこと） | `handoff.md`（v56） |
+| 2026-12-23 | `2026-12-23_CLAUDE_2.md` | `CLAUDE.md` | アンケートの説明から、払う額の質問を外すため | `CLAUDE.md` |
