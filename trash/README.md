@@ -203,3 +203,5 @@
 | 2026-12-23 | `2026-12-23_beta_end_survey_v3.md` | `beta_end_survey.md` | v4 作成のため（A3 の答えで質問を分けた、価値の質問 V を足した、消す日を 2/28 に） | `beta_end_survey.md`（v4） |
 | 2026-12-23 | `2026-12-23_handoff_v59.md` | `handoff.md` | v60 作成のため（アンケート v4、テスターの価値についての意見） | `handoff.md`（v60） |
 | 2026-12-23 | `2026-12-23_CLAUDE_4.md` | `CLAUDE.md` | `scripts/beta_end_survey_form.gs` を足すため | `CLAUDE.md` |
+| 2026-12-23 | `2026-12-23_beta_end_survey_v4.md` | `beta_end_survey.md` | v5 作成のため（B1〜B5 に「わからない」、D4 の文、2 章の章の番号のずれ） | `beta_end_survey.md`（v5） |
+| 2026-12-23 | `2026-12-23_beta_end_survey_form.gs` | `scripts/beta_end_survey_form.gs` | アンケート v5 に合わせるため（B1〜B5 に「わからない」、D4 の文） | `scripts/beta_end_survey_form.gs` |
