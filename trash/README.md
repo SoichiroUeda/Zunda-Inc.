@@ -196,3 +196,5 @@
 | 2026-12-23 | `2026-12-23_beta2_tester_mail.gs` | `scripts/beta2_tester_mail.gs` | 同じ日に作った最初の版。メールの文の日付の前後の空白を直すため | `scripts/beta2_tester_mail.gs` |
 | 2026-12-23 | `2026-12-23_CLAUDE_3.md` | `CLAUDE.md` | `beta2_tester_recruit.md` と `scripts/beta2_tester_mail.gs` を足すため | `CLAUDE.md` |
 | 2026-12-23 | `2026-12-23_handoff_v56.md` | `handoff.md` | v57 作成のため（1 月のテスターの募集の下書き） | `handoff.md`（v57） |
+| 2026-12-23 | `2026-12-23_beta2_tester_recruit_v1.md` | `beta2_tester_recruit.md` | v2 作成のため（Discord を使うと決めた。7 章に使い方） | `beta2_tester_recruit.md`（v2） |
+| 2026-12-23 | `2026-12-23_handoff_v57.md` | `handoff.md` | v58 作成のため（Discord を使うと決めた） | `handoff.md`（v58） |
