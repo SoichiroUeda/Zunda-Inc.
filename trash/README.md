@@ -202,3 +202,4 @@
 | 2026-12-23 | `2026-12-23_handoff_v58.md` | `handoff.md` | v59 作成のため（privacy.html に Discord の 1 行を足すと決めた） | `handoff.md`（v59） |
 | 2026-12-23 | `2026-12-23_beta_end_survey_v3.md` | `beta_end_survey.md` | v4 作成のため（A3 の答えで質問を分けた、価値の質問 V を足した、消す日を 2/28 に） | `beta_end_survey.md`（v4） |
 | 2026-12-23 | `2026-12-23_handoff_v59.md` | `handoff.md` | v60 作成のため（アンケート v4、テスターの価値についての意見） | `handoff.md`（v60） |
+| 2026-12-23 | `2026-12-23_CLAUDE_4.md` | `CLAUDE.md` | `scripts/beta_end_survey_form.gs` を足すため | `CLAUDE.md` |
