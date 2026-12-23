@@ -186,3 +186,7 @@
 | 2026-12-15 | `2026-12-15_payments_v1.md` | `payments.md` | v2 作成のため（beta2 の条件を取り決め v4 に、FT を 12/14 の週から） | `payments.md`（v2） |
 | 2026-12-15 | `2026-12-15_handoff_v53.md` | `handoff.md` | v54 作成のため（beta2_spec v8、FT の謝礼は 12/14 の週から） | `handoff.md`（v54） |
 | 2026-12-23 | `2026-12-23_beta2_spec_v8.md` | `beta2_spec.md` | アプリのリポジトリの v10（12/21：交渉の AI を 1/4 の版から Claude Haiku 5.5 に、保険のビルドを足した日程、同意書 v10）の写しに置き換え（ぷらぐらが添付。v9 はこのリポジトリにない） | `beta2_spec.md`（v10） |
+| 2026-12-23 | `2026-12-23_payments_v2.md` | `payments.md` | v3 作成のため（11 月の謝礼を 4 人とも払った日と払い方） | `payments.md`（v3） |
+| 2026-12-23 | `2026-12-23_CLAUDE.md` | `CLAUDE.md` | `beta_end_survey.md` を足し、`beta2_spec.md` v10 のことを書くため | `CLAUDE.md` |
+| 2026-12-23 | `2026-12-15_handoff_v54.md` | `handoff.md` | v55 作成のため（12/23 の今：beta2_spec v10、Rism の状態、謝礼を払った、終わりのアンケートの下書き）。**移した日は 12/23。名前の日付を誤って 12-15 にした（trash の名前は変えない決まりのため、このまま）** | `handoff.md`（v55） |
+| 2026-12-23 | `2026-12-23_beta_end_survey_v1.md` | `beta_end_survey.md` | v2 作成のため（共有範囲の行に、テスター向けの資料に書かない言葉が入っていた） | `beta_end_survey.md`（v2） |
