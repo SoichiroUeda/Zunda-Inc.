@@ -198,3 +198,5 @@
 | 2026-12-23 | `2026-12-23_handoff_v56.md` | `handoff.md` | v57 作成のため（1 月のテスターの募集の下書き） | `handoff.md`（v57） |
 | 2026-12-23 | `2026-12-23_beta2_tester_recruit_v1.md` | `beta2_tester_recruit.md` | v2 作成のため（Discord を使うと決めた。7 章に使い方） | `beta2_tester_recruit.md`（v2） |
 | 2026-12-23 | `2026-12-23_handoff_v57.md` | `handoff.md` | v58 作成のため（Discord を使うと決めた） | `handoff.md`（v58） |
+| 2026-12-23 | `2026-12-23_beta2_tester_recruit_v2.md` | `beta2_tester_recruit.md` | v3 作成のため（privacy.html に Discord の 1 行を足すと決めた） | `beta2_tester_recruit.md`（v3） |
+| 2026-12-23 | `2026-12-23_handoff_v58.md` | `handoff.md` | v59 作成のため（privacy.html に Discord の 1 行を足すと決めた） | `handoff.md`（v59） |
